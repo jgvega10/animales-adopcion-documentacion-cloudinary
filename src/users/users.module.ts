@@ -7,7 +7,6 @@ import { UsersController } from './users.controller';
 
 @Module({
   imports: [
-    // Animal también se necesita para gestionar favoritos
     TypeOrmModule.forFeature([User, Animal]),
   ],
   controllers: [UsersController],
